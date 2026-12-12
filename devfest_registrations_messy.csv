@@ -1,0 +1,195 @@
+reg_id,full_name,email,phone,city,age,registered_at,track,ticket_price,tshirt_size,attended
+1146,SARDOR TURSUNOV,sardor.tursunov49@inbox.uz,+998 97 744 89 06,namangan ,38,2026.11.07 23:53,Cloud,50 000,s,Y
+1023,shahnoza xolmatova,shahnoza.xolmatova23@mail.ru,+998 93 047 11 67,Farg'ona,34,"Oct 2, 2026",Web,FREE,Small,Yes
+1131,Farrukh Qodirov,farrukh.qodirov34@mail.ru,932239431,Tashkent,37,"Oct 28, 2026",Cloud,free,Large,N
+1018,LAYLO ERGASHEVA,laylo.ergasheva18mail.ru,998-95-653-7556,Toshkent,40,,Cloud,50000,s,no
+1030,Nodira Sobirova,nodira.sobirova30@gmail.com,8 953161172,Tashkent city,25,2026.11.02 09:18,AI/ML,"100,000 UZS",XL,1
+1071,SARDOR SAIDOV,sardor.saidov71@mail.ru,,Samarqand,45,2026-10-30,AI/ML,50k,S,No
+1158,Rustam Abdullayev,rustam.abdullayev61@mail.ru,(98) 659-39-83, Tashkent ,40,2026.11.24 19:28,,Free,Large,Y
+1020,  Farrukh   Mirzayev ,farrukh.mirzayev20@mail.ru,8 916572628,Tashkent city,24,2026-11-30 22:27:00,Web,Free,Large,0
+1105,Nilufar Karimova,,+998 90 698 72 05,tashkent,?,,Cloud,FREE,XL ,0
+1089,Nilufar Karimova,nilufar.karimova89@gmail,8 912938700,Tashkent city,26,2026.11.28 12:30,Android,Free,M,1
+1050,Madina Mirzayeva,madina.mirzayeva50@gmail.com,997221704,samarkand,17,2026.10.29 18:59,AI/ML,50000,s,N
+1026,Farrukh Karimov,farrukh.karimov26@inbox.uz,(95) 296-71-75,Farg'ona,26,"Oct 4, 2026",AI/ML,100000,S,Y
+1028,Gulnora Xolmatova,gulnora.xolmatova28@gmail.com,998-93-146-5840, Tashkent ,39,"Nov 19, 2026",AI/ML,75 000,xl,No
+1064,Timur Mirzayev,timur.mirzayev64@gmail.com,(97) 478-87-28,TASHKENT,24,"Nov 4, 2026",Android,50 000,,Yes
+1078,Rustam Sobirov,rustam.sobirov78@gmail.com,936224447, Tashkent ,18,"Nov 9, 2026",Web,75k,Small,Yes
+1162,Zarina Qodirova,ZARINA.QODIROVA65@MAIL.RU,+998943521103,samarkand,45.0,2026-11-27,AI/ML,Free,l,Yes
+1031,Laylo Abdullayeva,LAYLO.ABDULLAYEVA31@INBOX.UZ,998-99-482-1759,tashkent,36,2026.11.23 22:54,Android,50000 so'm,Medium,TRUE
+1108,AKMAL ISMOILOV,akmal.ismoilov11@inbox.uz,998-91-191-4856,-,28,19/11/2026,AI/ML,FREE,xl,No
+2000,ulugbek rahimov,ULUGBEK.RAHIMOV1@GMAIL.COM,(94) 389-08-38,tashkent,23,"Oct 9, 2026",Cloud,0,M,Y
+1013,Jasur Mirzayev,jasur.mirzayev13mail.ru,+998950196556, Tashkent ,0,2026-10-09 21:00:00,Web,50000 so'm,L,Y
+1015,Nilufar Abdullayeva,nilufar.abdullayeva15@gmail.com,(93) 003-79-17,Tashkent city,44,2026-11-07,Android,"75,000 UZS",L,True
+1042,Ulugbek Nazarov,ULUGBEK.NAZAROV42@MAIL.RU,,TASHKENT,25,2026-11-08,Web,50 000,M ,No
+1176,AKMAL ABDULLAYEV,akmal.abdullayev79@gmail.com,+998915701840,Fergana,40,"Oct 29, 2026",AI/ML,Free,XL,yes
+1076,JASUR YUSUPOV,jasur.yusupov76@inbox.uz,, Tashkent ,35,2026.11.13 08:40,Cloud,100000 so'm,Large,TRUE
+1136,Kamola Nazarova,KAMOLA.NAZAROVA39@MAIL.RU,+998902992280,namangan ,20 years,2026-10-09,Cloud,free,xl,1
+1130,  Aziz   Abdullayev , aziz.abdullayev33@inbox.uz ,(95) 914-76-60,bukhara,21,"Nov 5, 2026",Android,100k,S,
+1102,Bekzod Saidov,bekzod.saidov5@gmail.com,998-97-156-9154,Buxoro,20,2026-11-24 23:41:00,Cloud,50k,,N
+1173,  Madina   Karimova ,madina.karimova76@mail.ru,+998940344144,Tashkent city,33,2026-10-01 18:21:00,Android,"50,000 UZS",M ,TRUE
+1083,sherzod aliyev,sherzod.aliyev83@mail.ru,(91) 478-59-69,Tashkent,250,"Nov 28, 2026",Android,50 000,Small,Yes
+1053,Rustam Abdullayev,rustam.abdullayev53@gmail.com,957394731,Tashkent,43 years,"Nov 6, 2026",Android,100k,M ,Yes
+1166,Nilufar Saidova,nilufar.saidova69@mail.ru,+998952312209,Namangan,24,"Oct 20, 2026",AI/ML,50k,l,N
+1014,  Laylo   Saidova ,laylo.saidova14@mail.ru,+998946629946,Samarqand,,"Oct 10, 2026",AI/ML,50k,l,TRUE
+1115,Malika Ismoilova,malika.ismoilova18@inbox.uz,+998903354216,,34,2026-10-03 17:18:00,Cloud,"75,000 UZS",l,Y
+1096,Feruza Yusupova,feruza.yusupova96@gmail.com,+998910386571,tashkent,19,2026.11.21 10:37,Web,50 000,XL,1
+1057,  Rustam   Xolmatov , rustam.xolmatov57@mail.ru ,(99) 321-04-69,Farg'ona,23,"Oct 29, 2026",Web,75k,M,1
+1025,Nodira Mirzayeva,NODIRA.MIRZAYEVA25@GMAIL.COM,8 959947174,Ferghana,28,2026.11.17 22:05,Cloud,0,Medium,True
+1027,Madina Mirzayeva,madina.mirzayeva27@inbox.uz,8 990348247,Tashkent,31.0,2026-10-21 13:19:00,Web,FREE,xl,No
+1154,kamola tursunova,kamola.tursunova57@inbox.uz,+998 93 735 85 73,TASHKENT,38,,Cloud,100000 so'm,Small,Y
+1041,  Gulnora   Ergasheva ,gulnora.ergasheva41@gmail.com,954510762,N/A,28,2026-11-08,AI/ML,Free,,TRUE
+1127,OTABEK TURSUNOV,otabek.tursunov30@mail.ru,957985158,Tashkent,21,2026-10-26,Web,50 000,L,True
+1056,Laylo Saidova,laylo.saidova56@mail.ru,989078447,Namangan,41,13/11/2026,AI/ML,"75,000 UZS",Small,TRUE
+1006,Malika Aliyeva,malika.aliyeva6@inbox.uz,+998991331509,Ferghana,23,2026-10-01,Android,"100,000 UZS",M ,True
+1080,Feruza Ismoilova,feruza.ismoilova80@gmail.com,(94) 426-61-79,Farg'ona,34,2026-11-17 09:50:00,Android,free,s,TRUE
+1167,Nilufar Sobirova,nilufar.sobirova70@gmail.com,(98) 333-12-79,tashkent,38,2026-10-15 21:25:00,AI/ML,50000 so'm,M ,True
+1149,SHAHNOZA ALIYEVA,shahnoza.aliyeva52@inbox.uz,8 977784872,Tashkent city,33,2026-11-20 21:33:00,Cloud,75k,m,Y
+1051,Dilnoza Sobirova,dilnoza.sobirova51@mail.ru,+998 93 775 84 16,Samarqand,29,"Oct 27, 2026",Cloud,75k,Extra Large,0
+1120,Jasur Yusupov,jasur.yusupov23@inbox.uz,+998916375628,-,,30/10/2026,AI/ML,"50,000 UZS",Medium,True
+1016,Javohir Karimov,javohir.karimov16@inbox.uz,(99) 986-87-27,Samarkand,24,2026.11.27 23:40,Cloud,50 000,Extra Large,yes
+1179,LAYLO QODIROVA,laylo.qodirova82@mail.ru,(98) 963-93-82,Tashkent city,28 years,2026-11-07 21:36:00,Web,FREE,Small,Y
+2002,sardor karimov,SARDOR.KARIMOV92@MAIL.RU,+998 91 889 24 14,Farg'ona,32,2026-10-26,AI/ML,50000,Large,yes
+1110,FARRUKH KARIMOV,farrukh.karimov13@mail.ru,998-95-578-6103,tashkent,31,"Nov 6, 2026",Android,50000,s,True
+1052,ZARINA ISMOILOVA,zarina.ismoilova52@inbox.uz,930297021,TASHKENT,40,2026.11.12 09:38,Cloud,75000,XL,1
+1024,Akmal Nazarov,AKMAL.NAZAROV24@INBOX.UZ,+998 94 341 23 28,Toshkent,,"Nov 15, 2026",AI/ML,free,XL,False
+1132,Zarina Tursunova,zarina.tursunova35@mail.ru,959299556,Samarqand,16,26/10/2026,Cloud,75000 so'm,s,1
+1153,Gulnora Nazarova,gulnora.nazarova56@inbox.uz,957435031,Samarqand,36,01/10/2026,,FREE,M,yes
+2004,gulnora xolmatova,GULNORA.XOLMATOVA73@GMAIL.COM,,samarkand,36,"Oct 23, 2026",AI/ML,75000,Large,yes
+1062,shahnoza xolmatova,shahnoza.xolmatova62@inbox.uz,998-98-652-4041,TASHKENT,45,"Nov 9, 2026",Cloud,50000,XL ,Yes
+1113,Nodira Ergasheva,nodira.ergasheva16@gmail.com,998-99-248-2513,Samarqand,23,"Nov 10, 2026",Android,75000,Large,False
+1121,  Kamola   Ergasheva ,kamola.ergasheva24@mail.ru,+998917016608,samarkand,16,"Nov 26, 2026",Android,50000 so'm,Small,True
+1087,Sherzod Sobirov,sherzod.sobirov87@inbox.uz,8 986711684,TASHKENT,45,,Android,75 000,M ,0
+1084,zarina xolmatova,zarina.xolmatova84@inbox.uz,,Toshkent,30,2026.11.28 08:31,AI/ML,75000 so'm,M ,1
+1145,aziz karimov,,(99) 955-27-63,Samarkand,38,12/11/2026,Web,Free,l,0
+1001,Ulugbek Rahimov,ULUGBEK.RAHIMOV1@GMAIL.COM,(94) 389-08-38,tashkent,23,"Oct 9, 2026",Cloud,0,M,Y
+1068,  Ulugbek   Xolmatov ,ulugbek.xolmatov68@inbox.uz,8 935128682,SAMARKAND ,23,2026-10-25 17:29:00,AI/ML,"50,000 UZS",Extra Large,Yes
+1148,Shahnoza Xolmatova,shahnoza.xolmatova51@inbox.uz,982202341,TASHKENT,21,2026.10.04 23:35,Android,Free,XL ,1
+1016,Javohir Karimov,javohir.karimov16@inbox.uz,(99) 986-87-27,Samarkand,24,2026.11.27 23:40,Cloud,50 000,Extra Large,yes
+1150,Zarina Nazarova,zarina.nazarova53@inbox.uz,+998994064930,Tashkent,27,2026.11.29 20:15,Web,50000,M ,True
+1169,Farrukh Xolmatov,farrukh.xolmatov72@inbox.uz,8 991452111,TASHKENT,30,2026-11-03,Cloud,"100,000 UZS",,TRUE
+1159,Aziz Yusupov,aziz.yusupov62@inbox.uz,998-93-107-5224,Farg'ona,44,2026-11-08 17:05:00,Android,50000 so'm,Small,TRUE
+1123,Madina Mirzayeva,madina.mirzayeva26@inbox.uz,(93) 708-08-69,Tashkent city,45,2026-10-30,Cloud,100000 so'm,s,TRUE
+1065,LAYLO SOBIROVA,laylo.sobirova65@gmail.com,998-94-046-3745,SAMARKAND ,34,2026-11-01,Web,75k,Large,N
+1017,  Bekzod   Tursunov ,bekzod.tursunov17@mail.ru,+998 94 669 09 67,Tashkent city,27,2026.11.13 15:31,AI/ML,50000 so'm,M ,No
+1163,  Sevara   Ergasheva ,sevara.ergasheva66@inbox.uz,(95) 204-39-40,bukhara,36,"Nov 3, 2026",Android,50000 so'm,M,TRUE
+1063,Dilnoza Abdullayeva,dilnoza.abdullayeva63@gmail.com,,Fergana,25,2026-10-21 10:41:00,Android,50000 so'm,s,no
+1104,Timur Ismoilov,timur.ismoilov7@gmail.com,998-94-271-0405,Buxoro,19 years,2026-11-06,AI/ML,FREE,XL ,0
+1004,Akmal Ismoilov,akmal.ismoilov4@mail.ru,,,36,,Cloud,"100,000 UZS",M ,TRUE
+1147,Zarina Karimova,zarina.karimova50@mail.ru,,Tashkent city,21,2026.11.30 21:40,Android,free,m,TRUE
+1138,Laylo Ergasheva,,998-99-659-9162,namangan ,31,2026.10.30 17:38,Android,0,XL,Yes
+1097,SHERZOD SOBIROV, sherzod.sobirov0@inbox.uz ,998-91-277-5618,Buxoro,40,10/11/2026,Cloud,100000,m,Yes
+1090,  Bekzod   Abdullayev ,bekzod.abdullayev90@inbox.uz,,Ferghana,19,13/11/2026,Android,50k,S,Y
+1144,Bekzod Mirzayev,bekzod.mirzayev47@mail.ru,999472846,Tashkent city,40,,Web,75000,XL,TRUE
+1076,JASUR YUSUPOV,jasur.yusupov76@inbox.uz,, Tashkent ,35,2026.11.13 08:40,Cloud,100000 so'm,Large,TRUE
+1118,Jasur Rahimov,jasur.rahimov21@gmail.com,,Namangan,17,2026-11-12,,"50,000 UZS",S,True
+1008,madina karimova,madina.karimova8@mail.ru,998-98-026-0647,Samarkand,29,2026-11-24,Android,50000,S,True
+1034,Madina Abdullayeva,madina.abdullayeva34@inbox.uz,+998 95 612 00 47,-,19,2026-10-18 20:29:00,Web,75000,L,N
+1073,Gulnora Xolmatova,gulnora.xolmatova73@gmail.com,,samarkand,36,"Oct 23, 2026",AI/ML,75000,Large,yes
+1039,feruza karimova,,,Farg'ona,29,"Oct 25, 2026",Cloud,free,S,0
+1077,  Timur   Rahimov ,timur.rahimov77inbox.uz,998-98-551-1047,Bukhara,40,2026-10-05 13:27:00,Android,0,S,True
+1165,  Nodira   Tursunova ,nodira.tursunova68@mail.ru,8 977823298,Tashkent city,41,05/11/2026,Web,50000,m,yes
+1160,  Sherzod   Qodirov ,sherzod.qodirov63@gmail.com,8 975661390,namangan ,40,02/11/2026,Web,50000,Small,1
+1092,Sardor Karimov,sardor.karimov92@mail.ru,+998 91 889 24 14,Farg'ona,32,2026-10-26,AI/ML,50000,Large,yes
+1038,  Feruza   Sobirova ,FERUZA.SOBIROVA38@INBOX.UZ,,tashkent,twenty,2026-11-24 12:35:00,Android,75 000,Extra Large,0
+1046,JASUR YUSUPOV,jasur.yusupov46mail.ru,(93) 927-06-53,Namangan,35,2026.11.24 15:34,Web,50k,Large,N
+1054,Sherzod Xolmatov,sherzod.xolmatov54@gmail.com,+998905895782,Farg'ona,N/A,2026-11-13 21:49:00,Cloud,FREE,m,Yes
+1043,kamola rahimova,kamola.rahimova43@inbox.uz,(99) 995-52-71,Toshkent,30,"Nov 26, 2026",Android,Free,M,no
+1137,  Nilufar   Aliyeva ,nilufar.aliyeva40@mail.ru,+998913662103,Namangan,43,2026.11.22 12:38,Android,100k,Large,No
+2003,farrukh nazarov,FARRUKH.NAZAROV29@MAIL.RU,,Tashkent,43,17/11/2026,Cloud,50k,Large,Y
+2001,bekzod mirzayev,BEKZOD.MIRZAYEV47@MAIL.RU,999472846,Tashkent city,40,,Web,75000,XL,TRUE
+1066,Sherzod Rahimov,sherzod.rahimov66@mail.ru,,Samarqand,N/A,2026-11-17,Web,100k,m,True
+1059,Laylo Abdullayeva,laylo.abdullayeva59@mail.ru,949868000,Samarkand,38,16/11/2026,Cloud,50000 so'm,XL ,N
+1119,otabek xolmatov,otabek.xolmatov22@mail.ru,(99) 621-20-21,tashkent,45,"Nov 26, 2026",Web,75000 so'm,s,yes
+1175,Madina Sobirova,madina.sobirova78@gmail.com,,Buxoro,22,15/10/2026,AI/ML,100 000,S,no
+1100,Otabek Nazarov,otabek.nazarov3@inbox.uz,+998 99 598 56 42,Toshkent,26,2026-11-01 09:51:00,Web,50000,M,True
+1139,sherzod mirzayev,sherzod.mirzayev42@inbox.uz,(97) 946-36-88,tashkent,21,2026.11.18 16:19,Android,50000 so'm,XL ,no
+1044,Laylo Qodirova,laylo.qodirova44@mail.ru,+998 93 071 51 82,Toshkent,23,2026.10.15 19:23,Cloud,100000,Small,no
+1007,bekzod xolmatov,bekzod.xolmatov7@gmail.com,8 976670106,Farg'ona,26,04/10/2026,Cloud,"75,000 UZS",M ,False
+1178,NODIRA MIRZAYEVA,nodira.mirzayeva81@mail.ru,(99) 733-29-45, Tashkent ,21,2026-11-22,Cloud,75000 so'm,M ,N
+1171,  Dilnoza   Tursunova ,DILNOZA.TURSUNOVA74@GMAIL.COM,982249998,Tashkent,30,"Oct 12, 2026",Android,75k,Medium,yes
+1075,Jasur Nazarov,jasur.nazarov75@mail.ru,(97) 918-03-39,Tashkent,,"Nov 3, 2026",,50k,S,1
+1103,bekzod tursunov,bekzod.tursunov6@mail.ru,998-94-917-2513,bukhara,26,,Android,50 000,XL,no
+1070,Kamola Nazarova,kamola.nazarova70@gmail.com,988566246,Toshkent,40,2026.10.08 17:54,AI/ML,75k,M ,Y
+1014,  Laylo   Saidova ,laylo.saidova14@mail.ru,+998946629946,Samarqand,,"Oct 10, 2026",AI/ML,50k,l,TRUE
+1088,SARDOR NAZAROV,sardor.nazarov88@mail.ru,(90) 017-01-27,namangan ,16,14/10/2026,Cloud,Free,Large,TRUE
+1135,Feruza Yusupova,feruza.yusupova38@mail.ru,+998 94 865 57 79,SAMARKAND ,32,"Oct 15, 2026",Web,50 000,XL,TRUE
+1086,Javohir Sobirov,javohir.sobirov86@inbox.uz,+998939233095,Fergana,24,2026-11-06 17:18:00,Android,50000 so'm,Medium,No
+1085,nilufar rahimova,nilufar.rahimova85mail.ru,998-99-978-8191,samarkand,40,2026.10.12 22:34,Web,50000,,yes
+1133,sevara rahimova,SEVARA.RAHIMOVA36@INBOX.UZ,910809969,TASHKENT,,2026-11-09 12:23:00,Cloud,50000 so'm,m,Y
+1081,LAYLO KARIMOVA,,998-94-756-7982,SAMARKAND ,16,10/11/2026,Cloud,"75,000 UZS",l,yes
+1141,  Shahnoza   Aliyeva ,SHAHNOZA.ALIYEVA44@INBOX.UZ,931465669,Toshkent,,2026-10-23 10:35:00,Cloud,50 000,M,1
+1032,Shahnoza Karimova,shahnoza.karimova32@gmail.com,998-99-439-5339,Farg'ona,37,2026-10-25,AI/ML,Free,Small,N
+1012,Zarina Aliyeva,zarina.aliyeva12@gmail.com,936025634,Samarqand,41,2026.10.13 23:14,Web,50000,xl,Y
+1079,  Shahnoza   Karimova ,shahnoza.karimova79@mail.ru,(93) 459-37-52,Ferghana,26,2026.11.23 15:20,Web,100k,XL ,yes
+1114,JASUR ISMOILOV,jasur.ismoilov17@gmail.com,998-99-252-1752,namangan ,36 years,2026-11-15 14:48:00,AI/ML,free,L,1
+1126,Shahnoza Xolmatova,SHAHNOZA.XOLMATOVA29@GMAIL.COM,8 953973598,SAMARKAND ,35,2026-10-24,Web,100000,XL ,True
+1011,Nodira Abdullayeva,NODIRA.ABDULLAYEVA11@GMAIL.COM,+998 93 427 86 80,namangan ,18,2026-10-23 09:53:00,Web,Free,s,yes
+1067,Javohir Rahimov, javohir.rahimov67@mail.ru ,(98) 790-87-40,SAMARKAND ,24,2026-10-24,Android,FREE,s,Yes
+1060,  Farrukh   Saidov , farrukh.saidov60@inbox.uz ,+998989409749, Tashkent ,23,2026-11-19 13:33:00,AI/ML,"50,000 UZS",L,yes
+1072,Sevara Saidova,sevara.saidova72@mail.ru,,bukhara,23,"Nov 1, 2026",Web,75k,l,Y
+1164,Madina Saidova,MADINA.SAIDOVA67@INBOX.UZ,998-94-845-7620,Tashkent,37,2026-11-21,AI/ML,Free,M ,1
+1021,  Farrukh   Qodirov ,farrukh.qodirov21@mail.ru,(95) 808-31-36,SAMARKAND ,33,2026-11-23,AI/ML,50 000,L,True
+1134,Akmal Karimov,akmal.karimov37@inbox.uz,998-93-750-3731,samarkand,27,2026.10.22 19:24,Android,50000,m,N
+1029,Farrukh Nazarov,farrukh.nazarov29@mail.ru,,Tashkent,43,17/11/2026,Cloud,50k,Large,Y
+1095,JASUR ISMOILOV,jasur.ismoilov95@gmail.com,8 959375973,namangan ,44,2026-10-26,Cloud,Free,l,TRUE
+1124,  Kamola   Yusupova ,kamola.yusupova27@inbox.uz,8 958583339,TASHKENT,25,"Oct 30, 2026",Cloud,100000 so'm,xl,TRUE
+1010,Javohir Qodirov,javohir.qodirov10@gmail.com,+998 97 427 84 98,Fergana,37,2026-10-10,Web,50 000,m,Yes
+1009,Nilufar Karimova, nilufar.karimova9@mail.ru ,+998949909169,Fergana,32,09/10/2026,Cloud,75 000,Small,no
+1094,NILUFAR SAIDOVA,,995622086,Toshkent,26,"Nov 30, 2026",Android,"50,000 UZS",Small,0
+1106,  Gulnora   Ismoilova ,GULNORA.ISMOILOVA9@MAIL.RU,,namangan ,38,2026-11-03 21:48:00,AI/ML,100000 so'm,M ,0
+1069,FERUZA MIRZAYEVA,feruza.mirzayeva69@gmail.com,, Tashkent ,43,2026-11-05 15:52:00,Cloud,50 000,S,False
+1129,Aziz Abdullayev,aziz.abdullayev32@inbox.uz,+998 98 120 75 01,tashkent,17,2026.10.09 15:58,AI/ML,75 000,xl,True
+2005,madina karimova,MADINA.KARIMOVA8@MAIL.RU,998-98-026-0647,Samarkand,29,2026-11-24,Android,50000,S,True
+1128,  Akmal   Ismoilov ,akmal.ismoilov31@inbox.uz,8 940561648,Ferghana,,17/11/2026,Android,free,s,False
+1002,Laylo Yusupova,laylo.yusupova2@inbox.uz,,Namangan,23,13/11/2026,Web,50000,XL ,TRUE
+1151,sherzod abdullayev, sherzod.abdullayev54@mail.ru ,+998 99 974 97 35,Toshkent,,18/10/2026,Android,50000,L,Y
+1048,KAMOLA KARIMOVA,kamola.karimova48@mail.ru,937790104,Tashkent city,42.0,"Nov 24, 2026",Web,75k,L,1
+1058,AZIZ RAHIMOV,aziz.rahimov58@mail.ru,8 994801624,Fergana,27,12/10/2026,Cloud,FREE,M,Y
+1091,Sherzod Karimov,sherzod.karimov91@mail.ru,+998947613791,namangan ,44,2026-11-12 12:24:00,Web,75000,m,Y
+1174,Gulnora Ismoilova,gulnora.ismoilova77@mail.ru,908495880,Buxoro,34,2026-11-26,AI/ML,"100,000 UZS",Medium,True
+1116,Sardor Tursunov,sardor.tursunov19@gmail.com,+998 93 150 64 89,Farg'ona,35,2026.10.22 08:03,Android,100 000,Small,TRUE
+1142,timur qodirov,timur.qodirov45@gmail.com,,Toshkent,23,2026-11-25,Cloud,FREE,Small,TRUE
+1156,MADINA ERGASHEVA,MADINA.ERGASHEVA59@GMAIL.COM,987899405,,35,2026-10-01,Android,50k,m,N
+1131,Farrukh Qodirov,farrukh.qodirov34@mail.ru,932239431,Tashkent,37,"Oct 28, 2026",Cloud,free,Large,N
+1157,Sherzod Karimov,SHERZOD.KARIMOV60@INBOX.UZ,8 948633839,Namangan,21,"Nov 18, 2026",AI/ML,free,S,False
+1047,Timur Ergashev,timur.ergashev47@mail.ru,+998918141247,tashkent,20,2026-10-03,AI/ML,100 000,M,Y
+1109,  Dilnoza   Xolmatova ,dilnoza.xolmatova12@mail.ru,+998913247546,TASHKENT,N/A,"Nov 7, 2026",Web,Free,s,False
+1155,  Rustam   Xolmatov ,rustam.xolmatov58@mail.ru,,Toshkent,35,2026.10.24 20:12,Web,100 000,m,yes
+1117,NODIRA ABDULLAYEVA,nodira.abdullayeva20@gmail.com,,Tashkent,24,2026-11-07 21:18:00,Web,75 000,Large,
+1172,SHERZOD SOBIROV,sherzod.sobirov75@inbox.uz,+998917946954,Toshkent,34,2026.10.12 23:33,Web,"100,000 UZS",M,no
+1177,Laylo Ergasheva,,+998 91 495 87 02,TASHKENT,31,2026.10.02 20:03,AI/ML,100 000,Large,TRUE
+1022,  Akmal   Saidov , akmal.saidov22@gmail.com ,998-94-518-2337,TASHKENT,39,25/11/2026,Cloud,free,l,True
+1168,Sevara Ergasheva,sevara.ergasheva71@gmail.com,(98) 086-80-34,Samarkand,28,2026-11-25 22:10:00,Web,75000 so'm,S,Yes
+1141,  Shahnoza   Aliyeva ,SHAHNOZA.ALIYEVA44@INBOX.UZ,931465669,Toshkent,,2026-10-23 10:35:00,Cloud,50 000,M,1
+1125,MALIKA ABDULLAYEVA,MALIKA.ABDULLAYEVA28@GMAIL.COM,8 903424420,Buxoro,41,2026-10-25 19:52:00,Web,100000 so'm,XL,TRUE
+1037,  Nodira   Ergasheva ,nodira.ergasheva37@gmail.com,998-99-115-9212,Tashkent,35,2026.11.18 20:38,AI/ML,0,s,False
+1005,Shahnoza Sobirova,shahnoza.sobirova5@inbox.uz,977015430,samarkand,44,2026-10-03 23:52:00,Web,75k,Large,True
+1019,Kamola Aliyeva,kamola.aliyeva19@gmail.com,+998 95 529 91 24,Namangan,,2026-11-10 20:45:00,Web,Free,M,no
+1003,kamola tursunova,kamola.tursunova3@gmail.com,(98) 413-95-37,Tashkent city,44,2026-10-15 16:08:00,AI/ML,100000 so'm,M,Yes
+1035,  Dilnoza   Xolmatova ,dilnoza.xolmatova35@inbox.uz,+998 98 431 71 39,tashkent,17,2026-10-08 14:04:00,Web,50 000,Large,False
+1033,Rustam Xolmatov,rustam.xolmatov33@mail.ru,,Toshkent,37,"Nov 13, 2026",AI/ML,50 000,l,Y
+1074,Aziz Ergashev, aziz.ergashev74@gmail.com ,,Buxoro,27,13/10/2026,Web,50000,Small,yes
+1040,  Jasur   Tursunov ,jasur.tursunov40@mail.ru,+998 97 991 02 29,Bukhara,N/A,"Nov 22, 2026",Android,50000 so'm,M ,True
+1107,Farrukh Aliyev,farrukh.aliyev10@inbox.uz,+998 93 172 23 32,Tashkent city,29 years,2026-11-22 14:52:00,Android,FREE,Small,Y
+1093,JAVOHIR QODIROV,javohir.qodirov93gmail.com,8 978842524,samarkand,-1,2026-11-11 16:33:00,AI/ML,75k,,True
+1099,JASUR ALIYEV,JASUR.ALIYEV2@MAIL.RU,986706625,Fergana,45,2026-11-09 12:02:00,Cloud,75000 so'm,s,no
+1143,sherzod aliyev,sherzod.aliyev46@gmail.com,+998971827553,namangan ,24,24/10/2026,Web,"50,000 UZS",s,N
+1049,Laylo Ergasheva,laylo.ergasheva49@gmail.com,,tashkent,32,"Nov 13, 2026",Android,50000,M,TRUE
+1036,Aziz Yusupov, aziz.yusupov36@gmail.com ,973950240,Namangan,39,2026-10-04 23:28:00,AI/ML,"100,000 UZS",L,
+1122,GULNORA XOLMATOVA,gulnora.xolmatova25@mail.ru,958851027,Samarkand,42,24/11/2026,AI/ML,50000 so'm,S,N
+1045,Rustam Rahimov,rustam.rahimov45@mail.ru,,Samarqand,20,"Oct 27, 2026",Web,50000 so'm,m,Yes
+1170,Dilnoza Nazarova,DILNOZA.NAZAROVA73@GMAIL.COM,(95) 077-78-09, Tashkent ,23,2026-11-22 22:26:00,Web,100 000,L,Yes
+1055,Sevara Abdullayeva,sevara.abdullayeva55inbox.uz,998-93-253-5841,samarkand,22,2026-11-18 12:40:00,Web,100k,XL,TRUE
+1140,SARDOR ERGASHEV,sardor.ergashev43@gmail.com,+998 99 961 14 35,Toshkent,,2026-11-13,Web,75000 so'm,Small,True
+1112,Sevara Abdullayeva,sevara.abdullayeva15@mail.ru,8 953283096,Samarkand,26,2026.10.24 23:18,Android,100k,XL ,No
+1095,JASUR ISMOILOV,jasur.ismoilov95@gmail.com,8 959375973,namangan ,44,2026-10-26,Cloud,Free,l,TRUE
+1104,Timur Ismoilov,timur.ismoilov7@gmail.com,998-94-271-0405,Buxoro,19 years,2026-11-06,AI/ML,FREE,XL ,0
+1098,Jasur Xolmatov,JASUR.XOLMATOV1@GMAIL.COM,,Toshkent,41.0,2026.10.01 15:08,Android,100k,s,yes
+1033,Rustam Xolmatov,rustam.xolmatov33@mail.ru,,Toshkent,37,"Nov 13, 2026",AI/ML,50 000,l,Y
+1082,JAVOHIR XOLMATOV,javohir.xolmatov82@mail.ru,(93) 382-82-58,Samarqand,30,2026.10.13 13:40,,"100,000 UZS",S,yes
+1161,LAYLO QODIROVA,laylo.qodirova64@inbox.uz,(98) 416-86-22,TASHKENT,33,2026.10.13 15:15,Android,FREE,XL ,Y
+1101,feruza karimova,feruza.karimova4@inbox.uz,979059929,bukhara,42,2026-11-29,Web,FREE,xl,Yes
+1152,  Malika   Yusupova ,MALIKA.YUSUPOVA55@GMAIL.COM,,Buxoro,16.0,25/10/2026,Android,50000 so'm,XL,No
+1180,Sevara Rahimova,sevara.rahimova83@mail.ru,(90) 132-90-22,namangan ,33,"Nov 20, 2026",Cloud,75 000,Small,False
+1111,SARDOR SOBIROV,SARDOR.SOBIROV14@INBOX.UZ,8 932903494,tashkent,38,2026.11.14 19:29,AI/ML,100000,Large,Y
+1061,Sardor Karimov,sardor.karimov61@inbox.uz,998-93-838-5786, Tashkent ,21,"Nov 18, 2026",Web,50 000,M ,Y
